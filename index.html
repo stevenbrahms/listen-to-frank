@@ -2079,10 +2079,12 @@
     });
 
     // The list opens on Frank's headliners, then runs by date (the
-    // artworks.json order). Owner's pick, 2026-10-25. Bird in Space is in the
+    // artworks.json order). Owner's pick, 2026-10-25; Water Lilies moved to the
+    // top and Starry Night to 4th on 2026-12-14 (Starry Night's finish rate was
+    // the lowest of the headliners). Bird in Space is in the
     // Floor 6 Brancusi show, which closes 2027-02-27: swap it out then.
-    var FEATURED = ['starry-night-1889', 'water-lilies-claude-monet-1914-26', 'girl-before-a-mirror-1932',
-                    'flag-1954-55', 'bird-in-space-1928', 'les-demoiselles-davignon-1907', 'campbells-soup-cans-1962'];
+    var FEATURED = ['water-lilies-claude-monet-1914-26', 'girl-before-a-mirror-1932', 'flag-1954-55',
+                    'starry-night-1889', 'bird-in-space-1928', 'les-demoiselles-davignon-1907', 'campbells-soup-cans-1962'];
     function featuredFirst(list) {
       var top = FEATURED.map(function (id) { return list.find(function (a) { return a.id === id; }); }).filter(Boolean);
       return top.concat(list.filter(function (a) { return FEATURED.indexOf(a.id) < 0; }));
